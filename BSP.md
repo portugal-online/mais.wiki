@@ -6,7 +6,7 @@ Initialization
 Sensor handling:
 * [Microphone](bsp-microphone-api)
 
-* [Internal temperature and humidity](BSP-Internal-Temperature and-Humidity-API)
+* [Internal temperature and humidity](BSP-Internal-Temperature-and-Humidity-API)
 
 * [External temperature and humidity](bsp-externaltemphum)
 
