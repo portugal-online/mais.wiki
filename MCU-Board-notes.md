@@ -17,8 +17,8 @@ The uAir board will consist of the following components:
 *   Antenna (TBD, probably chip as in GNSE) and RF switches/passives.
 *   Sensors:
     *   Microphone (candidate VM3011, others being evaluated)
-    *   Air Quality Sensor (candidade ZMOD4510, others to be evaluated and/or used for comparison: BME680, BME688, place confluence reference)
-    *   Temperature/Humidity sensor (candidate STHC3, HS3001 being evaluated, place confluende reference here)
+    *   Air Quality Sensor (candidade ZMOD4510, others to be evaluated and/or used for comparison)
+    *   Temperature/Humidity sensor (candidate STHC3, HS3001 being evaluated)
 
 The MCU
 =======
