@@ -1,8 +1,6 @@
 # Before you start
 
-**This guide has been updated for the new repository infrastructure.** 
-
-I am assuming you already have access to gitlab, and have installed a SSH key (strongly adivised). The following steps assume you are using Linux and either debian or ubuntu.
+I am assuming you already have access to github, and have installed a SSH key (strongly adivised). The following steps assume you are using Linux and either debian or ubuntu.
 
 The software is split in two parts, using an hierarchical model. There is a base repository, based on The Things Network GNSE, and a child repository, where most of uAir development takes place. 
 
