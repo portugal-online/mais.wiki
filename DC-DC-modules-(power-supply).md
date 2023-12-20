@@ -1,0 +1,8 @@
+Some DC/DC modules are being evaluated. Objective is to reduce operating voltage to 1.8V from 3.0 or 3.6V, depending on the battery technology.
+
+| IC                                                                     | Features                        | Notes                                                                                                                                                                                                                  |
+| ---------------------------------------------------------------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Maxim MAX38640](max38640) | Buck, CE                        | Currently the only one assembled.                                                                                                                                                                                      |
+| Ricoh RP605x183                                                        | Buck-Boost, CE, Battery monitor | Battery monitor needs to be dynamically enabled to save power. We need to use the WCLSP part, since the QFN is not available. Boards included in second batch, ETA Sept 1st. Similar to GNSE, but lower voltage (1.8v) |
+| Rohm BD70522GUL                                                        | Buck, CE                        | No stock on Mouser. Board ready for assembly.                                                                                                                                                                          |
+| TI TPS62840           
