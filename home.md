@@ -15,6 +15,7 @@
 * [Radio](radio)
 * [Sensors](sensors)
   * [Sensirion SHT3C](sensirion-sht3c)
+* [I2C bus fault analysis](i2c-bus-fault-analysis-and-recovery)
 
 ### Software
 * [Software setup](software-setup)
