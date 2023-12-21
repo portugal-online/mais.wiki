@@ -19,7 +19,7 @@ Air Quality sensors
 | ---------------- | -------------- | ---------------------------------- |
 | Bosch BME680     | IAQ            | Only for comparison                |
 | Bosch BME688     | IAQ (software) | Closed-source libraries            |
-| Renesas ZMOD4510 | IAQ            | Closed-source libraries (it looks) |
+| Renesas ZMOD4510 | OAQ            | Closed-source libraries (it looks) |
 
 Temperature/Humidity
 --------------------
