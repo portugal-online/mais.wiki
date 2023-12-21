@@ -10,14 +10,14 @@ The board
 The uAir board will consist of the following components:
 
 *   MCU (STM32WL55)
-*   Power Supply module (still being evaluated: place confluence reference here)
+*   Power Supply module (still being evaluated)
 *   LSE 32.768KHz oscillator (TBD)
 *   HSE 32MHz oscillator (TBD, needed for RF)
 *   Load Switches (candidate TPS22860DBV, might change. Still TBD if we really need those for microphone)
 *   Antenna (TBD, probably chip as in GNSE) and RF switches/passives.
 *   Sensors:
     *   Microphone (candidate VM3011, others being evaluated)
-    *   Air Quality Sensor (candidade ZMOD4510, others to be evaluated and/or used for comparison)
+    *   Air Quality Sensor (candidate ZMOD4510, others to be evaluated and/or used for comparison)
     *   Temperature/Humidity sensor (candidate STHC3, HS3001 being evaluated)
 
 The MCU
@@ -30,11 +30,11 @@ The boot CPU is apparently always the M4.
 Clocking
 --------
 
-The MCU can be clocked from several sources (HSI, MSI, HSE, LSE). For this project the MSI clock is to be used. The clock speed is still to be defined, and should ideally provide the lowest power consumption for the load.
+The MCU can be clocked from several sources (HSI, MSI, HSE, LSE). For this project, the MSI clock is to be used. The clock speed is still to be defined, and should ideally provide the lowest power consumption for the load.
 
 The MCU can awake after the STOP1/STOP2 modes with a different clock. It's still unknown to me if we can choose the clock speed prior to entering sleep mode.
 
-Note that the MCU features two power contexts (frequency scaling) which directly relate to the clock and speed to be used. These are called Range1 and Range2. See section 6.1.4 of the reference manual.
+Note that the MCU features two power contexts (frequency scaling) which directly relate to the clock and speed to be used. These are called Range1 and Range2. Please take a look at section 6.1.4 of the reference manual.
 
 Run and Sleep modes
 -------------------
@@ -57,7 +57,7 @@ The MCU features a complex power management system with several run modes and se
 The radio
 ---------
 
-The radio requires HSE clock, so upon activation I think it needs to be stable (as well as powered up). The power control for the HSE is a GPIO. Note that the HSE can itself add about 4mA current (this still needs to be characterized once a suitable TCXO is chosen). For now the NUCLEO TCXO will be evaluated.
+The radio requires HSE clock, so upon activation I think it needs to be stable (as well as powered up). The power control for the HSE is a GPIO. Note that the HSE can itself add about 4mA current (this still needs to be characterized once a suitable TCXO is chosen). For now, the NUCLEO TCXO will be evaluated.
 
 In the MCU Run, Sleep and Stop 0 modes, the sub-GHz radio is prevented from entering Deep-Sleep mode.
 
