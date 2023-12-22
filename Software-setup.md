@@ -27,7 +27,7 @@ Create a base directory somewhere to hold the repository (called ${BASE} hereaft
 Issue the following command in that directory:
 
 ```plaintext
-git clone -b uair git@github.com:fikalab/generic-node-se.git uair-generic-node
+git clone -b uair git@github.com:portugal-online/generic-node-se.git uair-generic-node
 ```
 
 ## Init submodules
